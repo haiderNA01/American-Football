@@ -1,0 +1,31 @@
+MILESTONE 1 — SETUP & RUN INSTRUCTIONS
+=======================================
+
+STEP 1 — Create virtual environment
+-------------------------------------
+python3 -m venv venv
+
+STEP 2 — Activate virtual environment
+--------------------------------------
+source venv/bin/activate
+
+STEP 3 — Install dependencies
+------------------------------
+pip install -r requirements.txt
+
+STEP 4 — Run on Video  
+----------------------------------------------------------
+python3 milestone1_tracking.py \
+    d72b7dd0-c592-4210-8879-dbb1b562f931.mp4 \
+    d72b7dd0-c592-4210-8879-dbb1b562f931.json \
+    --output-dir ./output_m1
+
+OUTPUTS (saved to ./output_m1/)
+--------------------------------
+- <video_id>_tracked.mp4       Annotated video at input resolution
+- <video_id>_milestone1.json   Per-track, per-frame bounding boxes + keypoints
+
+NOTE
+----
+To run on any other video, replace the .mp4 and .json filenames with the
+matching UUID pair. Output directory can be changed via --output-dir.

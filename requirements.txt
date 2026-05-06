@@ -1,0 +1,22 @@
+# Milestone 1 — Flag Football Player Detection + Tracking
+# Tested with Python 3.12
+
+# Core detection + tracking
+ultralytics>=8.4.0        # YOLOv11, BoT-SORT tracker, ByteTrack
+lap>=0.5.12               # Linear assignment solver (required by BoT-SORT)
+
+# Deep learning backend (CPU or CUDA)
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Video I/O and image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Notebook environment
+jupyter>=1.0.0
+ipykernel>=6.0.0
+ipywidgets>=8.0.0         # progress widgets in notebook
+
+# Optional: faster video write via ffmpeg bindings
+# imageio[ffmpeg]>=2.28.0

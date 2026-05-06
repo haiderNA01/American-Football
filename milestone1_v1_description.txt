@@ -1,0 +1,17 @@
+MILESTONE 1 — DESCRIPTION
+==========================
+
+We use YOLOv11n-pose to detect every visible person in each frame and estimate
+their 17-point COCO body skeleton, while BoT-SORT assigns each detected person
+a persistent track ID that is maintained across frames using Kalman filtering,
+IoU-based association, and camera-motion compensation via sparse optical flow.
+
+Processing is restricted to active play segments only, identified by the
+start and end timestamps in the paired metadata JSON file, so dead-ball time
+between plays is skipped and the tracker is cleanly reset at each play boundary
+to prevent stale track IDs from contaminating the next play.
+
+The pipeline produces two outputs per video: an annotated MP4 at the original
+resolution showing bounding boxes, track ID labels, and color-coded skeletons
+on every confirmed player, and a structured JSON file containing per-track,
+per-frame bounding boxes, detection confidence.
